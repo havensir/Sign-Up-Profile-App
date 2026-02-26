@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="havensir_M7SignUpProfilePages.Views.ProfilePage"
+             BackgroundColor="#F0F0F0">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25"
+                         Spacing="25">
+
+        <!-- Title -->
+        <Label Text="Profile"
+               FontSize="28"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+        <Label Text="Signup Successful!"
+               TextColor="DarkGreen"
+               FontAttributes="Italic"
+               FontSize="18"
+               HorizontalTextAlignment="Center"/>
+
+        <!-- Profile Card -->
+        <Frame CornerRadius="20"
+               Padding="20"
+               HasShadow="True">
+
+            <VerticalStackLayout Spacing="15">
+
+                <!-- Username -->
+                <Label Text="Username"
+                   FontSize="16"
+                   TextColor="Black"
+                   FontAttributes="Bold"/>
+
+                <Label x:Name="UsernameLabel"
+                   FontSize="14"
+                   TextColor="Black"/>
+
+                <!-- Email -->
+                <Label Text="Email"
+                   FontSize="16"
+                   TextColor="Black"
+                   FontAttributes="Bold"/>  
+
+                <Label x:Name="EmailLabel"
+                   FontSize="14"
+                   TextColor="Black"/>
+
+                    <Label Text="Thank you for signing up!"
+                           FontSize="12"
+                           FontAttributes="Italic"
+                           HorizontalTextAlignment="Center"
+                           TextColor="#707070"
+                           Padding="15"/>
+
+                    <Button Text="Sign Out"
+                        Clicked="OnSignOutClicked"
+                        HeightRequest="50"
+                        CornerRadius="12"
+                        TextColor="White"
+                        FontAttributes="Bold"/>
+
+            </VerticalStackLayout>
+        </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
